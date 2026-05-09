@@ -1,0 +1,64 @@
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius);
+  border: 1px solid;
+  animation: fadeIn 0.4s ease;
+}
+
+.icon {
+  font-size: 1.8rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.verdict {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  opacity: 0.7;
+}
+
+/* Variants */
+.ai {
+  background: rgba(248, 113, 113, 0.08);
+  border-color: var(--red-dim);
+  color: var(--red);
+}
+
+.human {
+  background: rgba(74, 222, 128, 0.08);
+  border-color: var(--green-dim);
+  color: var(--green);
+}
+
+.mixed {
+  background: rgba(251, 191, 36, 0.08);
+  border-color: var(--yellow-dim);
+  color: var(--yellow);
+}
+
+.neutral {
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--text-muted);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
